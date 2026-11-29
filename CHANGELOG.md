@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.1
+
+- Add Patreon and Boosty for annual subscription
+- Add more context to the error messages
+- Update packages
+
 ## v1.1.0
 
 - Add Profanity Filter with custom blocked and allowed word lists
