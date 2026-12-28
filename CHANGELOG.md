@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.0
+
+- Add Paddle as payment method
+- Update UI translation
+- Update packages
+
 ## v1.1.1
 
 - Add Patreon and Boosty for annual subscription
