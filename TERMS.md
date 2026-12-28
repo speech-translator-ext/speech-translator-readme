@@ -1,7 +1,7 @@
 
 # Terms of Service
 
-**Last Updated:** July 17, 2026
+**Last Updated:** December 28, 2026
 
 Welcome to Speech Translator (the "Product", "Extension"). These Terms of Service ("Terms") constitute a legally binding agreement between you ("User", "you") and Kappaflow, operating as an independent developer ("we", "us", "our"), governing your use of the Speech Translator Extension and associated services.
 
@@ -20,11 +20,16 @@ You acknowledge and agree that the Product acts primarily as a User Interface (U
 - **Browser Compatibility:** The Product is designed to operate on supported versions of Google Chrome and Microsoft Edge. We do not guarantee functionality on other browsers or modified browser forks.
 
 ## 3. Subscriptions, Voluntary Support, and Refunds
-To support the ongoing development of the Product, users may make payments via third-party platforms such as Stripe, Patreon, or Boosty. 
-- **Subscriptions & Purchases:** Payments processed via Stripe (which may be handled by our authorized third-party merchant of record/agent) are for digital subscription services granting access to premium Product features.
-- **Voluntary Support:** Payments made to us via Patreon or Boosty are considered voluntary financial support. In appreciation of your support, we may grant your account access to certain premium features or benefits.
-- **No Refunds & EU/UK Waiver:** Because the Product provides immediate access to digital content and benefits, all payments are **strictly non-refundable**. *For users in the European Union and United Kingdom:* By making a purchase or supporting us and accessing premium features, you expressly consent to the immediate provision of the digital content and acknowledge that you thereby lose your statutory 14-day right of withdrawal. We may, at our sole and absolute discretion, grant a refund in exceptional circumstances, but we are under no obligation to do so.
-- **Disputes and Chargebacks:** If you initiate a chargeback or dispute a payment through your bank or payment provider, we reserve the right to immediately pause, suspend, or terminate your account and all associated premium benefits.
+> **If you experience any technical or billing issue, or wish to inquire about a refund, we strongly encourage you to contact us first at *contact@kappaflow.dev* before contacting a payment provider, bank, or card issuer — most issues can be resolved quickly directly with us.**
+
+**Managing Subscriptions:** Subscriptions renew automatically unless canceled before the next billing date. You can manage or cancel your plan at any time by logging into the Extension and going to **Options → Profile → Change Plan** (which will redirect you to the appropriate billing portal or subscription management page), via the link in your purchase confirmation email, or in your account settings on the payment platform used.
+
+Payments for the Product are processed through the following third-party platforms, each subject to its respective terms and refund rules:
+- **Paddle:** For orders processed through Paddle, **Paddle.com** acts as our authorized reseller and Merchant of Record, handling payment processing, invoicing, taxes, and order inquiries under [Paddle’s Buyer Terms](https://www.paddle.com/legal/buyer-terms). Unless required by applicable law, all Paddle transactions are non-refundable and non-exchangeable, subject to [Paddle’s Refund Policy](https://www.paddle.com/legal/refund-policy) and any non-waivable statutory consumer rights. If a Paddle order is refunded, access to the corresponding premium features will cease immediately.
+- **Patreon & Boosty (Voluntary Support):** Payments made via Patreon or Boosty constitute voluntary financial support and are also subject to the respective platform's terms. In appreciation of your support, we may grant your account access to certain premium features or benefits. Because access to digital benefits is provided immediately, all payments made via Patreon or Boosty are **strictly non-refundable**, except where required by applicable law (and, for EU/UK users, you expressly consent to immediate supply of the digital content and acknowledge that you thereby lose your statutory 14-day right of withdrawal).
+- **Stripe:** Payments processed via Stripe (which may be handled by our authorized third-party merchant of record or agent) are for digital subscriptions granting immediate access to premium features. All Stripe payments are **strictly non-refundable**, except where required by applicable law (and, for EU/UK users, by accessing premium features, you expressly consent to immediate supply of the digital content and acknowledge that you thereby lose your statutory 14-day right of withdrawal). Refunds may be granted only at our sole discretion in exceptional circumstances.
+
+**Disputes, Chargebacks, and Fraudulent Claims:** Initiating a chargeback or payment dispute with your bank, card issuer, or payment provider without contacting us first may result in the immediate suspension or termination of your account and all associated premium benefits. Furthermore, in the event of suspected chargeback fraud or "friendly fraud" (such as initiating a dispute based on false claims that a transaction was unauthorized or that services were not delivered), we reserve the right to contest the dispute and submit relevant evidence including registration records, Terms acceptance logs, service usage logs, and support communications to the payment provider, Merchant of Record, card network, and financial institutions. Where permitted by applicable law, we may also report suspected fraudulent activity to competent law enforcement agencies, cybercrime reporting centers (such as the FBI Internet Crime Complaint Center (IC3), UK Action Fraud, or local police authorities), and relevant regulatory bodies. Nothing in this section restricts any non-waivable consumer or card-scheme rights under applicable law.
 
 ## 4. Acceptable Use & Fair Use Policy
 You agree to use the Product only for its intended purposes. You are strictly prohibited from engaging in any of the following:
